@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/yuz331/banking-risk-analytics-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yuz331/banking-risk-analytics-platform/actions/workflows/ci.yml)
 
-An independent educational portfolio project developed with AI assistance, showcasing banking transaction data, SQL, Python, and risk monitoring requirements. **This is a prototype, not a banking or regulatory reporting system. All generated records are synthetic.**
+An independent educational portfolio project, showcasing banking transaction data, SQL, Python, and risk monitoring requirements. **This is a prototype, not a banking or regulatory reporting system. All generated records are synthetic.**
 
 ## Portfolio materials
 
