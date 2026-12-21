@@ -1,12 +1,14 @@
 # Banking Risk Analytics — portfolio guide
 
-**Yuzhan Gao · Independent, AI-assisted educational project · October 2026**
+**Yuzhan Gao · Banking risk analytics · December 2026**
 
 This project connects synthetic banking transactions, documented requirements,
 explainable detection rules and a local analyst review workflow. It is a personal
-portfolio project, developed with AI assistance, using entirely synthetic data.
+portfolio project using entirely synthetic data.
 
-![Implemented dashboard](../screenshots/dashboard_overview.jpg)
+[Try LedgerLens in the browser](https://ledgerlens-risk.pages.dev/) · [Explore the example cases](../web_demo.md)
+
+[![LedgerLens overview](../screenshots/ledgerlens.jpg)](https://ledgerlens-risk.pages.dev/)
 
 ## Start here
 
@@ -26,7 +28,7 @@ portfolio project, developed with AI assistance, using entirely synthetic data.
 - Seeded 50,000-transaction run: 300 customers, 450 accounts, four detection rules.
 - 282 saved alerts on the all-scenario seed-42 snapshot; repeated runs add zero
   alerts on unchanged input/configuration. Alert counts are not accuracy metrics.
-- 79 automated tests passed after installing the app dependencies.
+- 99 Python tests and 5 JavaScript checks passed with the dashboard dependencies and Node installed.
 - Real Streamlit browser screenshots, desktop/narrow layout checks, and persistent
   review save/reopen/fresh-session checks are documented in [UAT](../UAT.md).
 

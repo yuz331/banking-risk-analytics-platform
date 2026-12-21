@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LedgerLens | Banking risk analytics</title>
+    <meta
+      name="description"
+      content="Investigate synthetic banking transactions, explore four monitoring rules and record practice decisions in your browser."
+    />
+    <meta name="theme-color" content="#101f35" />
+    <link rel="icon" href="./logo.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="preload" href="./snapshot.json" as="fetch" crossorigin />
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip navigation</a>
+    <aside id="sidebar" aria-label="Workspace"></aside>
+    <div class="backdrop" data-do="menu"></div>
+    <div class="workspace">
+      <header id="top"></header>
+      <main id="main" tabindex="-1">
+        <p class="empty">Preparing the sample workspace…</p>
+        <noscript>Enable JavaScript to explore the sample data.</noscript>
+      </main>
+      <footer>LedgerLens · Synthetic data only · All times UTC · Amounts in CAD</footer>
+    </div>
+    <dialog id="modal" aria-labelledby="title"></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

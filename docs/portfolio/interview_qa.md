@@ -2,7 +2,7 @@
 
 These answers describe the implemented code and documented choices. Practise
 them against the repository. Adapt first-person wording to the work you have
-personally reviewed or performed; implementation and testing used AI assistance.
+personally reviewed or performed.
 
 ## Business and requirements
 
@@ -93,12 +93,16 @@ ingestion, authenticated roles, audit/evidence integrity, rule governance and
 deployment/operations requirements. Then validate accuracy and review impact on
 representative labeled data. Those are additional requirements, not completed work.
 
-**How did you use AI?**  
-"This is an AI-assisted portfolio project. I used an assistant for implementation,
-documentation and testing, and I am working through the modules and recorded design
-decisions. I distinguish the parts I have personally reviewed from the generated
-implementation and can show the evidence in the repository."
+**Why does the public site have 701 alerts while the local benchmark has 282?**
 
-Replace "working through" with a specific completed action only after doing it:
-for example, a local run, a recomputed median, a changed threshold or a test you
-have examined. Technical understanding is the useful follow-up to the artifact.
+The browser sample includes additional high-velocity bursts, receipt/transfer pairs
+and cross-border wires. It keeps 50,000 transactions and the same four rules.
+The baseline remains available for rerun and persistence tests. Both sets are
+synthetic, so neither distribution estimates real-world prevalence.
+
+**Can the browser simulator predict which settings are best?**
+
+It shows workload sensitivity at stricter R001 settings. For a fixed history,
+a higher cutoff can only remove alerts. Lower cutoffs could create new hits and
+require a new scan. Choosing settings would also require labels, a validation
+period and explicit costs for missed cases and unnecessary reviews.

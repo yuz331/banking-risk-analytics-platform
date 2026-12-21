@@ -15,7 +15,7 @@ from dashboard_data import alert_queue, cad, overview, queue_csv
 from review_alerts import ReviewConflict, ensure_review_schema, review_history, save_review
 from show_alerts import read_alerts
 
-st.set_page_config(page_title="Banking Risk Analytics", page_icon="🏦", layout="wide")
+st.set_page_config(page_title="Banking Risk Analytics", layout="wide")
 
 
 def main():

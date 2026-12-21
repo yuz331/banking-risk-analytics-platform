@@ -1,8 +1,19 @@
 # Case study: explainable banking transaction monitoring
 
 **Project owner:** Yuzhan Gao  
-**Type:** Independent portfolio prototype, built with AI-assisted development  
-**Stack:** Python, SQLite, SQL, Streamlit, pandas, Altair
+**Type:** Independent portfolio prototype
+
+**Stack:** Python, SQLite, SQL, Streamlit, pandas, Altair, JavaScript
+
+[Try the interactive case review](https://ledgerlens-risk.pages.dev/)
+
+## A decision an analyst can inspect
+
+In sample case AL-0530, account A00003 receives CAD 10,000 at 09:00 UTC and
+sends CAD 8,500 at 15:00. The outgoing amount is 85% of the receipt. Both the
+80% threshold and 24-hour window are met. A reviewer can inspect both wire
+records and the surrounding account history before recording a decision.
+Timing alone cannot establish the purpose or source of the payment.
 
 ## Problem and objective
 
@@ -35,19 +46,19 @@ and linked source evidence. Historical rules exclude current, same-time and futu
 transactions. CAD amounts are stored as integer cents; median comparisons preserve
 half-cent precision where necessary.
 
-The dashboard supports filtered, paginated review and evidence drill-down. Saving
+The local Streamlit dashboard supports filtered, paginated review and evidence drill-down. Saving
 a review appends notes/outcome/history and updates alert status in one transaction.
 A revision check rejects a stale form, and prior reviews remain available after
 refresh, detector reruns and a new application session.
 
-## Development results
+## Local benchmark and validation
 
 | Evidence | Observed result |
 | --- | --- |
 | Reproducible synthetic dataset | 50,000 transactions, 300 customers, 450 accounts |
 | All-scenario seed-42 alerts | R001 277; R002 1; R003 2; R004 2 |
 | Unchanged detection repeat | Zero additional logical alerts across all four rules |
-| Automated validation | 95 passing tests, including boundary, history, persistence, Streamlit interactions and safe demo preparation/reuse |
+| Automated validation | 99 Python tests and 5 JavaScript checks, including boundary, history, persistence, Streamlit interactions and safe demo preparation/reuse |
 | Demo setup | One command prepares all four scenarios, runs the rules and launches the dashboard with the selected database |
 | Continuous integration | Complete tests and fresh/repeated demo preparation on GitHub Actions across Ubuntu/Python 3.10/3.12 and Windows/Python 3.12 |
 | Browser validation | Real charts and evidence/review controls rendered; desktop and 390px screenshots inspected |

@@ -293,8 +293,7 @@ The case study, architecture and presentation material are in `docs/portfolio/`.
   and project resume wording are available in `docs/portfolio/`.
 - Simulated user stories and requirement-to-code/test traceability link the BRD
   to implemented local behavior and recorded acceptance evidence.
-- Project ownership is presented as independent, AI-assisted development using
-  synthetic data. The documents distinguish functional validation from unmeasured
+- The portfolio examples use only synthetic data. The documents distinguish functional validation from unmeasured
   fraud accuracy, business savings and production experience.
 - This update adds documentation only; detector/UI behavior and the previously
   verified 79-test implementation are unchanged.
@@ -334,3 +333,19 @@ The case study, architecture and presentation material are in `docs/portfolio/`.
 - CI automates developer checks. It uses AppTest rather than a real browser and
   does not deploy the dashboard or enforce a protected-branch merge policy.
   Current execution evidence is available in the repository's Actions tab.
+
+## 20. Public browser demonstration
+
+The public workspace supports review of a fixed, synthetic quarter without credentials.
+Its sample generator uses the existing import and detection pipeline in a temporary directory.
+The local Streamlit application remains the workflow for persistent SQLite review history.
+
+| ID | Acceptance criterion | Verification |
+| --- | --- | --- |
+| WEB-01 | Opening the site loads 50,000 posted transactions and all four rules without uploads. | Browser smoke test and snapshot distribution test |
+| WEB-02 | An alert opens its source transactions and each transaction links to related alerts. | Evidence integrity and browser model tests |
+| WEB-03 | A practice decision changes the open queue in the current tab. Reset restores the initial sample. | Browser review and reset tests |
+| WEB-04 | Increasing both R001 thresholds reproduces the full detector's trigger IDs with fixed history. | Python and JavaScript parity test |
+| WEB-05 | Only named static assets and a newly generated snapshot enter the deployment archive. | Archive allowlist test |
+
+See the [browser demo reference](docs/web_demo.md) for the data profile, limits and verification steps.

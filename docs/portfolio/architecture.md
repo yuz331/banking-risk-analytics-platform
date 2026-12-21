@@ -1,7 +1,8 @@
 # Architecture and implementation decisions
 
-The app is a local batch prototype. The source snapshot is treated as immutable
-through supported workflows; alerts and review history are written separately.
+The Python batch pipeline serves two interfaces. Streamlit reads from a persistent
+local database. The [browser demo](../web_demo.md) uses a synthetic snapshot
+generated during a separate build, with practice reviews stored in the current tab.
 
 ## Data and control flow
 
@@ -16,6 +17,9 @@ flowchart TB
     Detect --> Evidence["Alerts, evidence links and rule details"]
     Source --> Read["SQL overview and queue reads"]
     Evidence --> Read
+    Evidence --> Build["Isolated web build"]
+    Build --> Web["Static dashboard with synthetic snapshot"]
+    Web --> Tab["Practice decisions in session storage"]
     Read --> App["Streamlit dashboard"]
     App --> Review["Review API and history"]
     Review -->|"Atomic status update"| Evidence
